@@ -3,8 +3,6 @@
 import { useState } from 'react'
 import { Header } from '@/components/Header'
 import { SearchFilter } from '@/components/SearchFilter'
-import { PredictionsTable } from '@/components/PredictionsTable'
-import { PredictionsCards } from '@/components/PredictionsCards'
 import { usePredictions } from '@/hooks/usePredictions'
 import { useDebounce } from '@/hooks/useDebounce'
 import { useLocalStorage } from '@/hooks/useLocalStorage'
@@ -13,6 +11,8 @@ import { LoadingSpinner } from '@/components/ui/LoadingSpinner'
 import { Button } from '@/components/ui/Button'
 import { RefreshCw, Table, Grid } from 'lucide-react'
 import { DateSelector } from '@/components/DAteSelector'
+import { PredictionsTable } from '@/components/PredictionsTable'
+import { PredictionsCards } from '@/components/PredictionsCard'
 
 export default function HomePage() {
   const [selectedDate, setSelectedDate] = useState<string>(getTodayString())
