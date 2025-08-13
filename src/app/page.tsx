@@ -12,7 +12,7 @@ import { Button } from '@/components/ui/Button'
 import { RefreshCw, Table, Grid } from 'lucide-react'
 import { PredictionsTable } from '@/components/PredictionsTable'
 import { PredictionsCards } from '@/components/PredictionsCard'
-import { DateSelector } from '@/components/DAteSelector'
+import { DateSelector } from '@/components/DateSelector'
 
 export default function HomePage() {
   const [selectedDate, setSelectedDate] = useState<string>(getTodayString())
