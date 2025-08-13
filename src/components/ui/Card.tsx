@@ -28,7 +28,7 @@ export const CardHeader = ({ className, children, ...props }: CardProps) => {
 
 export const CardContent = ({ className, children, ...props }: CardProps) => {
   return (
-    <div className={cn('p-6 pt-0', className)} {...props}>
+    <div className={cn('p-6 pt-2', className)} {...props}>
       {children}
     </div>
   )

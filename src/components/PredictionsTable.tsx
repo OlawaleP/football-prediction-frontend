@@ -1,7 +1,7 @@
 import { Prediction } from '@/types/prediction.types'
-import { formatTime, formatDisplayDate } from '@/utils/date.utils'
+import { formatTime } from '@/utils/date.utils'
 import { formatWinChance, getCompetitionColor } from '@/utils/format.utils'
-import { Calendar, Clock, Trophy } from 'lucide-react'
+import { Clock, Trophy } from 'lucide-react'
 
 interface PredictionsTableProps {
   predictions: Prediction[]
@@ -50,9 +50,9 @@ export const PredictionsTable = ({ predictions }: PredictionsTableProps) => {
                 </div>
               </td>
               
-              <td className="py-4 px-4">
+              <td className="py-4 px-2">
                 <span
-                  className={`inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium ${getCompetitionColor(
+                  className={`inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium text-purple-600 ${getCompetitionColor(
                     prediction.competition
                   )}`}
                 >
@@ -60,14 +60,14 @@ export const PredictionsTable = ({ predictions }: PredictionsTableProps) => {
                   {prediction.competition}
                 </span>
                 {prediction.round && (
-                  <div className="text-xs text-gray-500 mt-1">
+                  <div className="text-xs text-gray-500 mt-1 ">
                     {prediction.round}
                   </div>
                 )}
               </td>
               
               <td className="py-4 px-4">
-                <div className="flex items-center text-sm text-gray-600">
+                <div className="flex items-center text-sm text-green-600">
                   <Clock className="w-4 h-4 mr-1" />
                   {formatTime(prediction.matchTime)}
                 </div>

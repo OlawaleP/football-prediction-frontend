@@ -8,6 +8,7 @@ export class PredictionsService {
       const response = await api.get<PredictionsResponse>(
         `${API_ENDPOINTS.PREDICTIONS}?date=${date}`
       );
+      console.log('Predictions fetched:', response.data);
       return response.data;
     } catch (error) {
       console.error('Error fetching predictions:', error);
@@ -18,13 +19,12 @@ export class PredictionsService {
   static async getPredictionsWithCache(date: string): Promise<PredictionsResponse> {
     const cacheKey = `predictions-${date}`;
     
-    // Check if we have cached data (in production, you might want to use a proper cache)
     const cachedData = sessionStorage.getItem(cacheKey);
+    console.log('Cached data:', cachedData);
     
     if (cachedData) {
       try {
         const parsed = JSON.parse(cachedData);
-        // Check if cache is less than 1 hour old
         if (Date.now() - parsed.timestamp < 3600000) {
           return { ...parsed.data, cached: true };
         }
@@ -35,7 +35,6 @@ export class PredictionsService {
 
     const response = await this.getPredictions(date);
     
-    // Cache the response
     sessionStorage.setItem(cacheKey, JSON.stringify({
       data: response,
       timestamp: Date.now(),
@@ -44,3 +43,4 @@ export class PredictionsService {
     return response;
   }
 }
+

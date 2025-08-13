@@ -8,6 +8,11 @@ export interface Prediction {
   date: string;
   venue?: string;
   round?: string;
+  awayWinChance?: number;
+  drawChance?: number;
+  country?: string;
+  homeWinOdds?: number;
+  awayWinOdds?: number;
 }
 
 export interface PredictionsResponse {

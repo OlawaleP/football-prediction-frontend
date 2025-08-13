@@ -19,16 +19,13 @@ class ApiService {
   }
 
   private setupInterceptors(): void {
-    // Request interceptor
     this.client.interceptors.request.use(
       (config) => {
-        // Add any auth headers here if needed
         return config;
       },
       (error) => Promise.reject(error)
     );
 
-    // Response interceptor
     this.client.interceptors.response.use(
       (response) => response,
       (error: AxiosError) => {

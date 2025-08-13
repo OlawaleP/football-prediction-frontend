@@ -15,7 +15,7 @@ export const Header = () => {
           
           <div className="hidden md:flex items-center space-x-4">
             <div className="text-sm text-gray-600">
-              Powered by AI predictions
+              Powered by BetwaySure predictions
             </div>
           </div>
         </div>

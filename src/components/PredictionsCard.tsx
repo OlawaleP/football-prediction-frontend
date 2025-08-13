@@ -22,7 +22,6 @@ export const PredictionsCards = ({ predictions }: PredictionsCardsProps) => {
       {predictions.map((prediction, index) => (
         <Card key={prediction.id || index} className="hover:shadow-lg transition-shadow">
           <CardContent className="p-6">
-            {/* Competition Badge */}
             <div className="flex items-center justify-between mb-4">
               <span
                 className={`inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium ${getCompetitionColor(
@@ -39,11 +38,10 @@ export const PredictionsCards = ({ predictions }: PredictionsCardsProps) => {
               </div>
             </div>
 
-            {/* Teams */}
             <div className="text-center mb-4">
-              <div className="flex items-center justify-center space-x-3">
-                <div className="flex-1 text-right">
-                  <div className="font-semibold text-lg text-primary-600 truncate">
+              <div className="flex items-center justify-center space-x-3 flex-wrap">
+                <div className="flex-1 min-w-0 text-right">
+                  <div className="font-semibold text-lg text-primary-600 overflow-hidden text-ellipsis whitespace-nowrap max-w-[150px] md:max-w-[200px]">
                     {prediction.homeTeam}
                   </div>
                   <div className="text-xs text-gray-500">HOME</div>
@@ -53,8 +51,8 @@ export const PredictionsCards = ({ predictions }: PredictionsCardsProps) => {
                   <span className="text-sm font-medium text-gray-600">VS</span>
                 </div>
                 
-                <div className="flex-1 text-left">
-                  <div className="font-semibold text-lg text-gray-800 truncate">
+                <div className="flex-1 min-w-0 text-left">
+                  <div className="font-semibold text-lg text-gray-800 overflow-hidden text-ellipsis whitespace-nowrap max-w-[150px] md:max-w-[200px]">
                     {prediction.awayTeam}
                   </div>
                   <div className="text-xs text-gray-500">AWAY</div>
@@ -62,7 +60,6 @@ export const PredictionsCards = ({ predictions }: PredictionsCardsProps) => {
               </div>
             </div>
 
-            {/* Win Probability */}
             <div className="text-center mb-4">
               <div className="inline-flex flex-col items-center">
                 <div className="text-xs text-gray-500 mb-1">HOME WIN PROBABILITY</div>
@@ -80,7 +77,6 @@ export const PredictionsCards = ({ predictions }: PredictionsCardsProps) => {
               </div>
             </div>
 
-            {/* Additional Info */}
             <div className="border-t border-gray-100 pt-4 space-y-2">
               {prediction.venue && (
                 <div className="flex items-center text-sm text-gray-600">
@@ -97,7 +93,6 @@ export const PredictionsCards = ({ predictions }: PredictionsCardsProps) => {
               )}
             </div>
 
-            {/* Progress Bar */}
             <div className="mt-4">
               <div className="w-full bg-gray-200 rounded-full h-2">
                 <div

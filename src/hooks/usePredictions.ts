@@ -23,8 +23,10 @@ export const usePredictions = (date: string | null): UsePredictionsReturn => {
 
     try {
       const response: PredictionsResponse = await PredictionsService.getPredictionsWithCache(targetDate);
+
+      console.log('Response from service in Hook:', response);
       
-      if (response.success) {
+      if (response.data) {
         setPredictions(response.data || []);
         setCached(response.cached || false);
       } else {
@@ -53,7 +55,6 @@ export const usePredictions = (date: string | null): UsePredictionsReturn => {
 
   const refetch = () => {
     if (date) {
-      // Clear cache before refetching
       sessionStorage.removeItem(`predictions-${date}`);
       fetchPredictions(date);
     }
