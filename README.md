@@ -2,19 +2,19 @@
 
 A modern, responsive Next.js application that displays football match predictions with home team win probabilities above 50%. Built with TypeScript, TailwindCSS, and following React best practices.
 
-## 🚀 Features
+## Features
 
-- **📅 Date Selection**: Pick any date to view predictions
-- **🔍 Real-time Search**: Filter matches by team names or competitions
-- **📱 Responsive Design**: Optimized for mobile, tablet, and desktop
-- **🎯 Multiple Views**: Toggle between table and card layouts
-- **⚡ Performance**: Debounced search, caching, and optimized re-renders
-- **🔄 Error Handling**: Comprehensive error boundaries and API error handling
-- **💾 Caching**: Session-based caching for repeated requests
-- **♿ Accessibility**: Semantic HTML and keyboard navigation
-- **🎨 Modern UI**: Clean design with Tailwind CSS
+- **Date Selection**: Pick any date to view predictions
+- **Real-time Search**: Filter matches by team names or competitions
+- **Responsive Design**: Optimized for mobile, tablet, and desktop
+- **Multiple Views**: Toggle between table and card layouts
+- **Performance**: Debounced search, caching, and optimized re-renders
+- **Error Handling**: Comprehensive error boundaries and API error handling
+- **Caching**: Session-based caching for repeated requests
+- **Accessibility**: Semantic HTML and keyboard navigation
+- **Modern UI**: Clean design with Tailwind CSS
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Framework**: Next.js 14 (App Router)
 - **Language**: TypeScript
@@ -24,7 +24,7 @@ A modern, responsive Next.js application that displays football match prediction
 - **Date Handling**: date-fns
 - **Utilities**: clsx for conditional classes
 
-## 📦 Installation
+## Installation
 
 ### Prerequisites
 
@@ -36,7 +36,7 @@ A modern, responsive Next.js application that displays football match prediction
 
 1. **Clone or create the project:**
 ```bash
-git clone 
+git clone https://github.com/OlawaleP/football-prediction-frontend.git
 ```
 
 2. **Install dependencies:**
@@ -61,13 +61,6 @@ npm run dev
 
 The application will be available at `http://localhost:3000`
 
-## 🔧 Configuration
-
-### Environment Variables
-
-| Variable | Description | Default |
-|----------|-------------|---------|
-| `NEXT_PUBLIC_API_BASE_URL` | Backend API URL | `http://localhost:3001` |
 
 ### API Integration
 
@@ -96,7 +89,7 @@ The frontend expects your backend to provide:
 }
 ```
 
-## 🎯 Key Features Explained
+## Key Features Explained
 
 ### Smart Caching
 - Results cached in sessionStorage for 1 hour
